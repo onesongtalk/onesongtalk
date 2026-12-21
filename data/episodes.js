@@ -1,6 +1,16 @@
 window.EPISODES = {
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "episodes": [
+  {
+   "id": "bXlV3y5ugAU",
+   "program": "showtime",
+   "ep": 38,
+   "title": "太獨裁留不住人，太友好員工會騎到老闆頭上！為什麼有些主管的部屬願意說真話？林文政教授：既能嚴格，也能仁慈！ Feat. 林文政教授",
+   "published": "2026-12-18",
+   "summary": "00:00 樂團管理與企業領導：指揮和團員的關係",
+   "url": "https://www.youtube.com/watch?v=bXlV3y5ugAU",
+   "thumb": "https://i.ytimg.com/vi/bXlV3y5ugAU/hqdefault.jpg"
+  },
   {
    "id": "w56aCl6BmUU",
    "program": "oldgirls",
