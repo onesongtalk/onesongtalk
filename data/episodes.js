@@ -1,6 +1,26 @@
 window.EPISODES = {
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "episodes": [
+  {
+   "id": "RjESAq0GR7I",
+   "program": "backstage",
+   "ep": 41,
+   "title": "《千秋管弦之夜》2027夢想啟航，成年人下班後浪漫的第二人生！ Ft. 藝聲家交響樂團",
+   "published": "2026-12-28",
+   "summary": "下班趕排練、週末顧完小孩再練琴，只為站上專業舞台！",
+   "url": "https://www.youtube.com/watch?v=RjESAq0GR7I",
+   "thumb": "https://i.ytimg.com/vi/RjESAq0GR7I/hqdefault.jpg"
+  },
+  {
+   "id": "6BuGPcSOtgw",
+   "program": "backstage",
+   "ep": 41,
+   "title": "《千秋管弦之夜》2027夢想啟航，成年人下班後浪漫的第二人生！ Ft. 藝聲家交響樂團",
+   "published": "2026-12-28",
+   "summary": "下班趕排練、週末顧完小孩再練琴，只為站上專業舞台！",
+   "url": "https://www.youtube.com/watch?v=6BuGPcSOtgw",
+   "thumb": "https://i.ytimg.com/vi/6BuGPcSOtgw/hqdefault.jpg"
+  },
   {
    "id": "sSH0_c377Qk",
    "program": "yong",
